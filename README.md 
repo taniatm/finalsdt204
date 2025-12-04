@@ -1,0 +1,32 @@
+# Online Store Product Analyzer
+
+Simple CLI tool to analyze product categories and pricing from public fake product APIs.
+
+## Features
+
+- List categories
+- Average price by category
+- Cheapest and most expensive items (per category and overall)
+- Export results to CSV (`summary_by_category.csv`, `all_items.csv`, `meta_overall.json`)
+- Uses `pandas` and `numpy` for data analysis
+- Fetches data from an external API (FakeStoreAPI or DummyJSON)
+## API used
+
+- FakeStoreAPI — https://fakestoreapi.com/
+- DummyJSON — https://dummyjson.com/products
+
+## Files
+
+- `app.py` — main CLI program
+- `requirements.txt` — Python dependencies
+- `Dockerfile` — to build Docker image
+- `.gitignore` — ignore files for git
+- `README.md` — this file
+
+## How to run locally
+
+1. Create virtualenv
+   ```bash
+   python -m venv .venv
+   source .venv/bin/activate
+   pip install -r requirements.txt
